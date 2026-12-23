@@ -19,11 +19,13 @@ def train_step(model, opt, x0, material):
     t = torch.randint(0, T, (len(x0),), device=x0.device)
     eps = torch.randn_like(x0)                 # 정답이 될 노이즈
     xt = add_noise(x0, t, eps)
-    loss = F.mse_loss(model(xt, t, material), eps)
+    noise_loss = F.mse_loss(model(xt, t, material), eps)
+    # 모델이 forward에서 self.aux_loss를 남기면 0.1을 곱해 함께 학습한다. 없으면 전과 똑같다.
+    loss = noise_loss + 0.1 * getattr(model, "aux_loss", 0.0)
     opt.zero_grad()
     loss.backward()
     opt.step()
-    return loss.item()
+    return noise_loss.item()                   # 기록은 노이즈 손실만. 부품이 있든 없든 같은 잣대로 비교한다
 
 
 @torch.no_grad()
