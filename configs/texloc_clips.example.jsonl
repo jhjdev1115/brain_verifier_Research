@@ -1,0 +1,6 @@
+# P1/P2 real clips: 20 rows, 5 per category (skin, hair_fur, fabric, nature). Lines starting with # are ignored.
+# path: a high-bitrate source, ideally 1080p or above (downscaling to 480p hides compression artefacts).
+# caption: an English description written for Wan, without naming real people.
+# start_sec: where the 33 frames (about 2 s at 16 fps) begin. license: the terms you checked.
+{"id": "skin_01", "category": "skin", "path": "/path/to/clip.mp4", "start_sec": 0.0, "caption": "Close-up of a woman's face in soft window light, visible skin pores and fine hairs, she slowly turns her head.", "license": "<terms you checked, e.g. Pexels License, checked 2026-12-xx>", "source": "https://..."}
+{"id": "fabric_01", "category": "fabric", "path": "/path/to/clip2.mp4", "start_sec": 1.5, "caption": "Macro shot of a coarse wool sweater moving in the wind, individual fibers and knit pattern clearly visible.", "license": "<terms you checked, e.g. Pexels License, checked 2026-12-xx>", "source": "https://..."}

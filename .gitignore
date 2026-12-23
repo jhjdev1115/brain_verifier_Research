@@ -1,0 +1,22 @@
+# 환경과 캐시
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# 큰 파일: 데이터, 모델 가중치, 큰 배열, 영상
+data/
+*.pt
+*.npz
+*.mp4
+
+# 공개하지 않는 문서: 개인 작업 메모, 다른 논문의 내용을 옮겨 적은 노트, 공부 자료(교재와 논문 해설)
+HANDOFF.md
+research_notes/
+reports/*.pdf
+reports/논문 해설/
+reports/꿈 기반 AI 현실 모니터링 선행연구.md
+scripts/paper_guides/
+scripts/study_book/text/
+scripts/study_book/fig/

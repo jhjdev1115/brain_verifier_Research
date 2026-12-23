@@ -1,0 +1,9 @@
+real vs real (floor): [np.float64(1.06), np.float64(1.11), np.float64(1.0), np.float64(1.05)]
+50 steps: fine detail vs material {'천': np.float64(0.6), '나무': np.float64(0.88), '가죽': np.float64(0.85), '돌': np.float64(0.64)} 8 s
+250 steps: fine detail vs material {'천': np.float64(0.66), '나무': np.float64(0.94), '가죽': np.float64(0.92), '돌': np.float64(0.84)} 38 s
+1000 steps: fine detail vs material {'천': np.float64(0.68), '나무': np.float64(0.95), '가죽': np.float64(0.94), '돌': np.float64(0.89)} 150 s
+step 0: 예측이 놓친 비율 32x32 5.084, 64x64 2.057 | 틀린 재질이면 5.262, 2.074 | correct 크기 0.00000, 0.00000
+step 100: 예측이 놓친 비율 32x32 0.937, 64x64 0.858 | 틀린 재질이면 2.346, 1.011 | correct 크기 0.00227, 0.00392
+step 300: 예측이 놓친 비율 32x32 0.703, 64x64 0.420 | 틀린 재질이면 2.162, 0.577 | correct 크기 0.00266, 0.00416
+step 1000: 예측이 놓친 비율 32x32 0.601, 64x64 0.230 | 틀린 재질이면 1.148, 0.318 | correct 크기 0.00414, 0.00471
+부품을 껐을 때 출력이 달라진 정도 0.0023348452523350716 | 마지막 노이즈 손실 0.06057135760784149
